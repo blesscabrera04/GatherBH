@@ -85,10 +85,33 @@ export default function BusinessPortal({ onHome, accountEmail }: { onHome: () =>
     if(!businessId || busy)return;setBusy(true);setNotice("");
     try {const {error}=await supabase.from("offers").update({is_active:offer.status!=="Active"}).eq("id",offer.id).eq("business_id",businessId).select("id").single();if(error)throw error;setNotice("Offer status updated.");await loadRecords(businessId);}catch(e){setNotice(message(e));}finally{setBusy(false);}
   }
-  async function updateClaim(reference: string, status: Claim["status"]) {
-    if(!businessId || busy || status==="Pending")return;setBusy(true);setNotice("");
-    try {const {error}=await supabase.from("claims").update({status}).eq("reference",reference).eq("status","Pending").select("reference").single();if(error)throw error;setNotice(`Claim marked ${status.toLowerCase()}.`);await loadRecords(businessId);}catch(e){setNotice(message(e));}finally{setBusy(false);}
+ async function updateClaim(reference: string, status: Claim["status"]) {
+  if (!businessId || busy || status === "Pending") return;
+
+  const expectedStatus = status === "Redeemed" ? "Approved" : "Pending";
+
+  setBusy(true);
+  setNotice("");
+
+  try {
+    const { error } = await supabase
+      .from("claims")
+      .update({ status })
+      .eq("reference", reference)
+      .eq("status", expectedStatus)
+      .select("reference")
+      .single();
+
+    if (error) throw error;
+
+    setNotice(`Claim marked ${status.toLowerCase()}.`);
+    await loadRecords(businessId);
+  } catch (e) {
+    setNotice(message(e));
+  } finally {
+    setBusy(false);
   }
+}
 
   async function updateProfile(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();

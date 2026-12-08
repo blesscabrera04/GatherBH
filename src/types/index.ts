@@ -3,7 +3,7 @@ export type AuthMode = "login" | "register";
 export type AccountType = "customer" | "business";
 export type DemoSession = { role: AccountType; email: string };
 export type Category = "Dining" | "Cinema" | "Recreation";
-export type ClaimStatus = "Pending" | "Approved" | "Rejected";
+export type ClaimStatus = "Pending" | "Approved" | "Rejected" | "Redeemed";
 
 export type MarketplaceOffer = {
   id: string;
