@@ -18,6 +18,8 @@
     background: var(--cream);
     color: var(--charcoal);
     font-family: "Inter", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
     min-width: 320px;
   }
   h1,
@@ -71,7 +73,7 @@
 }
 .logo b {
   color: var(--purple);
-  font-size: 10px;
+  font-size: 14px;
   letter-spacing: 0.7px;
 }
 .logo-mark {
@@ -118,7 +120,7 @@
 .nav-links button {
   position: relative;
   color: #4f4a57;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 500;
   transition: color 0.2s;
 }
@@ -150,7 +152,7 @@
   border-radius: 99px;
   background: var(--purple);
   color: white;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
   padding: 13px 20px 13px 23px;
   box-shadow: 0 9px 24px rgba(115, 87, 166, 0.2);
@@ -189,7 +191,7 @@
   color: var(--purple);
   text-transform: uppercase;
   letter-spacing: 1.9px;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 700;
 }
 .eyebrow > span {
@@ -222,7 +224,7 @@
 }
 .hero-actions .primary-button {
   padding: 16px 24px 16px 28px;
-  font-size: 14px;
+  font-size: 16px;
 }
 .secondary-button {
   display: inline-flex;
@@ -231,7 +233,7 @@
   padding: 15px 22px;
   border: 1px solid #d9d4dc;
   border-radius: 99px;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
   transition:
     background 0.2s,
@@ -268,15 +270,15 @@
   place-items: center;
   background: var(--purple);
   color: white;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 700;
 }
 .hero-proof p {
-  font-size: 11px;
+  font-size: 14px;
   line-height: 1.5;
 }
 .hero-proof strong {
-  font-size: 13px;
+  font-size: 15px;
 }
 .hero-proof p span {
   color: #8c8690;
@@ -330,7 +332,7 @@
   background: rgba(255, 255, 255, 0.88);
   backdrop-filter: blur(10px);
   color: #403947;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 600;
 }
 .floating-deal {
@@ -350,7 +352,7 @@
   color: var(--purple);
   text-transform: uppercase;
   letter-spacing: 1.3px;
-  font-size: 9px;
+  font-size: 14px;
   font-weight: 700;
 }
 .floating-deal strong {
@@ -361,7 +363,7 @@
 .floating-deal small {
   margin-top: 3px;
   color: #918b94;
-  font-size: 10px;
+  font-size: 14px;
 }
 .lavender-orbit {
   position: absolute;
@@ -408,7 +410,7 @@
   color: white;
   border-radius: 12px;
   padding: 14px 23px;
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 600;
   transition: background 0.2s;
 }
@@ -423,7 +425,7 @@
   border-top: 1px solid #f2eff2;
   margin-top: 8px;
   color: #aaa5ad;
-  font-size: 10px;
+  font-size: 14px;
 }
 .quick-search button {
   padding: 4px 9px;
@@ -454,7 +456,7 @@
 .section-heading > p {
   max-width: 430px;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.8;
 }
 .category-grid {
@@ -492,7 +494,7 @@
   position: absolute;
   top: 22px;
   right: 22px;
-  font-size: 10px;
+  font-size: 14px;
   letter-spacing: 1px;
   opacity: 0.8;
 }
@@ -501,7 +503,7 @@
   inset: auto 28px 28px;
 }
 .category-content small {
-  font-size: 9px;
+  font-size: 14px;
   text-transform: uppercase;
   letter-spacing: 1.5px;
   color: #ddd1ed;
@@ -514,7 +516,7 @@
 .category-content p {
   margin-top: 3px;
   opacity: 0.75;
-  font-size: 12px;
+  font-size: 15px;
 }
 .category-arrow {
   position: absolute;
@@ -552,7 +554,7 @@
   align-items: center;
   gap: 10px;
   color: #d7d2da;
-  font-size: 12px;
+  font-size: 15px;
   border-bottom: 1px solid #746f78;
   padding-bottom: 5px;
   transition: color 0.2s;
@@ -603,7 +605,7 @@
   background: var(--purple);
   color: white;
   border-radius: 99px;
-  font-size: 9px;
+  font-size: 14px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.8px;
@@ -638,7 +640,7 @@
   align-items: center;
   justify-content: space-between;
   color: var(--purple);
-  font-size: 9px;
+  font-size: 14px;
   text-transform: uppercase;
   letter-spacing: 1.1px;
   font-weight: 700;
@@ -660,7 +662,7 @@
 .deal-body > p {
   margin-top: 2px;
   color: #8b8690;
-  font-size: 11px;
+  font-size: 14px;
 }
 .deal-footer {
   display: flex;
@@ -679,7 +681,7 @@
 .deal-footer small {
   grid-column: 1 / -1;
   color: #99949c;
-  font-size: 8px;
+  font-size: 13px;
   text-transform: uppercase;
   letter-spacing: 1px;
 }
@@ -690,13 +692,13 @@
 }
 .deal-footer del {
   color: #aaa5ad;
-  font-size: 10px;
+  font-size: 14px;
 }
 .deal-footer button {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 700;
   transition: color 0.2s;
 }
@@ -712,7 +714,7 @@
   border-radius: 9px;
   background: var(--lilac);
   color: var(--purple-dark);
-  font-size: 10px;
+  font-size: 14px;
   line-height: 1.4;
 }
 .empty-state {
@@ -727,7 +729,7 @@
 .empty-state p {
   margin: 8px 0 20px;
   color: #aaa5ad;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .how-section {
@@ -748,7 +750,7 @@
   max-width: 450px;
   color: var(--muted);
   line-height: 1.8;
-  font-size: 14px;
+  font-size: 16px;
 }
 .mini-stat {
   margin-top: 34px;
@@ -765,7 +767,7 @@
   padding-left: 14px;
   border-left: 1px solid #d9d4dc;
   color: #827d86;
-  font-size: 10px;
+  font-size: 14px;
   line-height: 1.4;
 }
 .steps {
@@ -791,7 +793,7 @@
   background: white;
   color: var(--purple);
   font-family: "Poppins";
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 600;
   box-shadow: 0 8px 25px rgba(57, 46, 64, 0.09);
   border: 1px solid #eee9f2;
@@ -804,7 +806,7 @@
   max-width: 400px;
   margin-top: 6px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.7;
 }
 .step-line {
@@ -825,7 +827,7 @@
 }
 .footer-cta span {
   color: var(--purple);
-  font-size: 10px;
+  font-size: 14px;
   text-transform: uppercase;
   letter-spacing: 1.5px;
   font-weight: 700;
@@ -844,7 +846,7 @@
   border-radius: 99px;
   color: white;
   background: var(--charcoal);
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 600;
   transition:
     transform 0.2s,
@@ -869,13 +871,13 @@
   margin-top: 20px;
   max-width: 270px;
   color: #a7a2ab;
-  font-size: 12px;
+  font-size: 15px;
   line-height: 1.8;
 }
 .footer-grid h4 {
   margin-bottom: 18px;
   color: #c9becf;
-  font-size: 10px;
+  font-size: 14px;
   text-transform: uppercase;
   letter-spacing: 1.5px;
 }
@@ -888,7 +890,7 @@
 .footer-grid button,
 .footer-grid p {
   color: #aaa5ad;
-  font-size: 11px;
+  font-size: 14px;
   transition: color 0.2s;
 }
 .footer-grid button:hover {
@@ -906,7 +908,7 @@
   padding: 10px 0;
   outline: none;
   color: white;
-  font-size: 11px;
+  font-size: 14px;
 }
 .newsletter button {
   color: #c9b8e5;
@@ -917,7 +919,7 @@
   padding-block: 22px;
   border-top: 1px solid #3c3840;
   color: #827d86;
-  font-size: 9px;
+  font-size: 14px;
 }
 
 .auth-page {
@@ -960,7 +962,7 @@
   align-items: center;
   gap: 8px;
   color: #b7b1bb;
-  font-size: 11px;
+  font-size: 14px;
   transition: color 0.2s;
 }
 .auth-visual-top > button:hover {
@@ -982,7 +984,7 @@
   margin-top: 20px;
   max-width: 470px;
   color: #bbb5be;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.8;
 }
 .auth-quote {
@@ -994,14 +996,14 @@
 .auth-quote p {
   color: #ddd8df;
   font-family: "Poppins";
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.6;
 }
 .auth-quote span {
   display: block;
   margin-top: 8px;
   color: #8d8791;
-  font-size: 9px;
+  font-size: 14px;
 }
 .auth-photo-strip {
   position: absolute;
@@ -1042,7 +1044,7 @@
   color: var(--purple);
   text-transform: uppercase;
   letter-spacing: 1.5px;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 700;
 }
 .auth-heading h2 {
@@ -1053,7 +1055,7 @@
 .auth-heading p {
   margin-top: 7px;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 15px;
   line-height: 1.6;
 }
 .auth-tabs {
@@ -1068,7 +1070,7 @@
   padding: 11px;
   color: #817b84;
   border-radius: 8px;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 600;
   transition:
     background 0.2s,
@@ -1085,7 +1087,7 @@
 .account-picker > label {
   display: block;
   margin-bottom: 8px;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 600;
 }
 .account-picker > div {
@@ -1115,11 +1117,11 @@
   color: var(--purple);
 }
 .account-picker button strong {
-  font-size: 10px;
+  font-size: 14px;
 }
 .account-picker button small {
   color: #99939d;
-  font-size: 8px;
+  font-size: 13px;
 }
 .account-picker button.active {
   border-color: var(--purple);
@@ -1135,7 +1137,7 @@
 .field > span {
   display: block;
   margin-bottom: 7px;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 600;
 }
 .input-wrap {
@@ -1164,7 +1166,7 @@
   min-width: 0;
   outline: none;
   color: var(--charcoal);
-  font-size: 11px;
+  font-size: 14px;
 }
 .input-wrap input::placeholder {
   color: #aaa5ad;
@@ -1177,13 +1179,13 @@
   display: block;
   margin-top: 5px;
   color: #b74750;
-  font-size: 9px;
+  font-size: 14px;
 }
 .forgot-row {
   display: flex;
   justify-content: space-between;
   margin-top: 15px;
-  font-size: 9px;
+  font-size: 14px;
 }
 .forgot-row label {
   display: flex;
@@ -1206,7 +1208,7 @@
   flex-direction: column;
   gap: 2px;
   border-radius: 9px;
-  font-size: 9px;
+  font-size: 14px;
 }
 .form-alert {
   color: #8b363e;
@@ -1218,7 +1220,7 @@
 }
 .form-alert strong,
 .form-success strong {
-  font-size: 10px;
+  font-size: 14px;
 }
 .auth-submit {
   width: 100%;
@@ -1231,7 +1233,7 @@
   color: white;
   background: var(--purple);
   border-radius: 10px;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 600;
   box-shadow: 0 9px 22px rgba(115, 87, 166, 0.22);
   transition:
@@ -1246,7 +1248,7 @@
   margin-top: 20px;
   text-align: center;
   color: #8d8791;
-  font-size: 9px;
+  font-size: 14px;
 }
 .auth-switch button {
   color: var(--purple);
@@ -1390,7 +1392,7 @@
   }
   .hero-copy > p {
     margin-top: 18px;
-    font-size: 14px;
+    font-size: 16px;
     line-height: 1.7;
   }
   .hero-actions {
@@ -1433,7 +1435,7 @@
     gap: 9px;
   }
   .search-bar input {
-    font-size: 12px;
+    font-size: 15px;
   }
   .search-bar button {
     padding: 12px;
@@ -1441,7 +1443,7 @@
   }
   .search-bar button::after {
     content: "Search";
-    font-size: 10px;
+    font-size: 14px;
   }
   .quick-search {
     overflow-x: auto;
@@ -1529,7 +1531,7 @@
     font-size: 38px;
   }
   .auth-visual-content > p {
-    font-size: 12px;
+    font-size: 15px;
   }
   .auth-quote {
     display: none;
@@ -1550,7 +1552,7 @@
     align-items: center;
     gap: 5px;
     color: var(--purple);
-    font-size: 10px;
+    font-size: 14px;
   }
   .auth-form-shell {
     margin-inline: auto;
@@ -1613,7 +1615,7 @@
 .customer-nav nav button {
   position: relative;
   color: #67616c;
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 600;
   transition: color 0.2s;
 }
@@ -1649,7 +1651,7 @@
   border-radius: 50%;
   background: var(--lilac);
   color: var(--purple);
-  font-size: 9px;
+  font-size: 14px;
   font-weight: 700;
 }
 .customer-account div {
@@ -1658,11 +1660,11 @@
   padding-right: 5px;
 }
 .customer-account strong {
-  font-size: 9px;
+  font-size: 14px;
 }
 .customer-account small {
   color: #99939c;
-  font-size: 7px;
+  font-size: 13px;
 }
 .browse-page {
   padding-bottom: 100px;
@@ -1712,7 +1714,7 @@
 .browse-title-row p {
   margin-top: 17px;
   color: #706a75;
-  font-size: 14px;
+  font-size: 16px;
 }
 .browse-count {
   display: flex;
@@ -1730,7 +1732,7 @@
   padding-left: 14px;
   border-left: 1px solid #c7bad8;
   color: #716a77;
-  font-size: 9px;
+  font-size: 14px;
   line-height: 1.5;
   text-transform: uppercase;
   letter-spacing: 0.8px;
@@ -1763,7 +1765,7 @@
   flex: 1;
   outline: none;
   color: var(--charcoal);
-  font-size: 12px;
+  font-size: 15px;
 }
 .market-search input::placeholder {
   color: #aaa5ad;
@@ -1783,7 +1785,7 @@
   display: block;
   margin: 0 0 7px 2px;
   color: #756f79;
-  font-size: 8px;
+  font-size: 13px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.7px;
@@ -1806,11 +1808,11 @@
   outline: none;
   color: var(--charcoal);
   background: transparent;
-  font-size: 10px;
+  font-size: 14px;
 }
 .filter-control b {
   color: var(--purple);
-  font-size: 8px;
+  font-size: 13px;
   letter-spacing: 0.4px;
 }
 .filter-actions {
@@ -1825,7 +1827,7 @@
 .clear-filters {
   padding: 10px 16px;
   color: #79737d;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 600;
 }
 .clear-filters:hover {
@@ -1839,7 +1841,7 @@
   border-radius: 99px;
   background: var(--lilac);
   color: var(--purple);
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 700;
   transition:
     transform 0.2s,
@@ -1874,7 +1876,7 @@
 .results-heading span,
 .results-heading p {
   color: #99939d;
-  font-size: 9px;
+  font-size: 14px;
 }
 .results-heading p {
   padding: 7px 10px;
@@ -1923,7 +1925,7 @@
   border-radius: 99px;
   background: rgba(255, 255, 255, 0.92);
   color: var(--purple);
-  font-size: 8px;
+  font-size: 13px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.7px;
@@ -1937,14 +1939,14 @@
   background: rgba(36, 33, 45, 0.77);
   color: white;
   backdrop-filter: blur(8px);
-  font-size: 8px;
+  font-size: 13px;
 }
 .market-card-body {
   padding: 18px;
 }
 .market-card-body > p {
   color: var(--purple);
-  font-size: 9px;
+  font-size: 14px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.8px;
@@ -1960,7 +1962,7 @@
   gap: 5px;
   margin-top: 9px;
   color: #8d8790;
-  font-size: 9px;
+  font-size: 14px;
 }
 .market-location svg {
   color: var(--purple);
@@ -1983,7 +1985,7 @@
 }
 .market-price small {
   color: #a19ba4;
-  font-size: 7px;
+  font-size: 13px;
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
@@ -1996,7 +1998,7 @@
 .market-price em {
   color: #8c8690;
   font-family: "Inter";
-  font-size: 7px;
+  font-size: 13px;
   font-style: normal;
   font-weight: 500;
 }
@@ -2011,14 +2013,14 @@
   align-items: center;
   gap: 5px;
   color: #77717b;
-  font-size: 8px;
+  font-size: 13px;
 }
 .market-card-footer button {
   display: flex;
   align-items: center;
   gap: 5px;
   color: var(--charcoal);
-  font-size: 9px;
+  font-size: 14px;
   font-weight: 700;
 }
 .market-card-footer button:hover {
@@ -2056,7 +2058,7 @@
   max-width: 390px;
   margin: 8px 0 20px;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 14px;
   line-height: 1.6;
 }
 .surprise-backdrop {
@@ -2109,7 +2111,7 @@
   border-radius: 99px;
   background: var(--purple);
   color: white;
-  font-size: 8px;
+  font-size: 13px;
   text-transform: uppercase;
   letter-spacing: 0.7px;
   font-weight: 700;
@@ -2120,7 +2122,7 @@
 .surprise-content > p {
   margin-top: 30px;
   color: var(--purple);
-  font-size: 9px;
+  font-size: 14px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.8px;
@@ -2137,12 +2139,12 @@
   gap: 9px;
   margin: 22px 0 27px;
   color: #77717a;
-  font-size: 10px;
+  font-size: 14px;
 }
 .try-again {
   margin: 16px 0 0 18px;
   color: var(--purple);
-  font-size: 9px;
+  font-size: 14px;
   font-weight: 700;
 }
 @keyframes fade-in {
@@ -2165,7 +2167,7 @@
   align-items: center;
   gap: 8px;
   color: #756f79;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 600;
   transition: color 0.2s;
 }
@@ -2215,13 +2217,13 @@
   border-radius: 99px;
   background: rgba(255, 255, 255, 0.18);
   backdrop-filter: blur(8px);
-  font-size: 8px;
+  font-size: 13px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.8px;
 }
 .details-image-label strong {
-  font-size: 10px;
+  font-size: 14px;
 }
 .details-content {
   padding: 25px 0;
@@ -2229,7 +2231,7 @@
 .details-business {
   margin-top: 28px;
   color: var(--purple);
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 1px;
@@ -2246,7 +2248,7 @@
   gap: 6px;
   margin-top: 14px;
   color: #7f7883;
-  font-size: 10px;
+  font-size: 14px;
 }
 .details-location svg {
   color: var(--purple);
@@ -2254,7 +2256,7 @@
 .details-description {
   margin-top: 26px;
   color: #69636d;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.85;
 }
 .details-metrics {
@@ -2276,7 +2278,7 @@
 }
 .details-metrics small {
   color: #938d96;
-  font-size: 7px;
+  font-size: 13px;
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
@@ -2289,7 +2291,7 @@
 .details-metrics span {
   margin-top: 2px;
   color: #aaa4ad;
-  font-size: 7px;
+  font-size: 13px;
 }
 .terms-box {
   margin-top: 26px;
@@ -2299,7 +2301,7 @@
   box-shadow: 0 7px 24px rgba(49, 40, 54, 0.05);
 }
 .terms-box h3 {
-  font-size: 13px;
+  font-size: 15px;
 }
 .terms-box ul {
   display: flex;
@@ -2312,7 +2314,7 @@
   align-items: flex-start;
   gap: 9px;
   color: #706a74;
-  font-size: 9px;
+  font-size: 14px;
   line-height: 1.5;
 }
 .terms-box li span {
@@ -2330,7 +2332,7 @@
   border-radius: 11px;
   background: var(--purple);
   color: white;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 700;
   box-shadow: 0 10px 25px rgba(115, 87, 166, 0.22);
   transition:
@@ -2345,7 +2347,7 @@
   margin-top: 10px;
   text-align: center;
   color: #9b959e;
-  font-size: 8px;
+  font-size: 13px;
 }
 
 /* Claim deal */
@@ -2371,7 +2373,7 @@
 .claim-form-card > p {
   margin-top: 9px;
   color: #746e78;
-  font-size: 11px;
+  font-size: 14px;
   line-height: 1.7;
 }
 .claim-form-card form {
@@ -2379,14 +2381,14 @@
 }
 .claim-form-card form label > span {
   display: block;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 700;
 }
 .claim-form-card form label > small {
   display: block;
   margin-top: 4px;
   color: #98929b;
-  font-size: 8px;
+  font-size: 13px;
 }
 .participant-counter {
   height: 58px;
@@ -2428,7 +2430,7 @@
   display: block;
   margin-top: 6px;
   color: #b74750;
-  font-size: 8px;
+  font-size: 13px;
   font-style: normal;
 }
 .claim-total {
@@ -2449,7 +2451,7 @@
 }
 .claim-total span {
   color: #81778c;
-  font-size: 8px;
+  font-size: 13px;
 }
 .claim-total strong {
   margin-top: 4px;
@@ -2474,14 +2476,14 @@
 }
 .claim-summary > div > span {
   color: #c6b6dd;
-  font-size: 8px;
+  font-size: 13px;
   text-transform: uppercase;
   letter-spacing: 0.8px;
 }
 .claim-summary p {
   margin-top: 15px;
   color: #b7b1ba;
-  font-size: 8px;
+  font-size: 13px;
   text-transform: uppercase;
   letter-spacing: 0.7px;
 }
@@ -2502,7 +2504,7 @@
   align-items: center;
   gap: 11px;
   color: #c4bec7;
-  font-size: 9px;
+  font-size: 14px;
 }
 .claim-summary li > span {
   display: flex;
@@ -2511,7 +2513,7 @@
 }
 .claim-summary li small {
   color: #7f7983;
-  font-size: 7px;
+  font-size: 13px;
   text-transform: uppercase;
 }
 .claim-success {
@@ -2554,7 +2556,7 @@
   max-width: 500px;
   margin: 17px auto 0;
   color: #706a74;
-  font-size: 12px;
+  font-size: 15px;
   line-height: 1.75;
 }
 .reference-card {
@@ -2575,7 +2577,7 @@
 }
 .reference-card small {
   color: #9a949d;
-  font-size: 7px;
+  font-size: 13px;
   text-transform: uppercase;
   letter-spacing: 0.6px;
 }
@@ -2592,7 +2594,7 @@
   display: block;
   margin: 16px auto 0;
   color: #79727c;
-  font-size: 9px;
+  font-size: 14px;
   font-weight: 600;
 }
 
@@ -2619,7 +2621,7 @@
 .claims-hero p {
   margin-top: 7px;
   color: #aaa4ad;
-  font-size: 11px;
+  font-size: 14px;
 }
 .claims-stats {
   display: flex;
@@ -2642,7 +2644,7 @@
 .claims-stats span {
   margin-top: 1px;
   color: #918b95;
-  font-size: 7px;
+  font-size: 13px;
   text-transform: uppercase;
   letter-spacing: 0.6px;
 }
@@ -2671,7 +2673,7 @@
   padding: 8px 13px;
   border-radius: 7px;
   color: #88828b;
-  font-size: 8px;
+  font-size: 13px;
   font-weight: 600;
 }
 .claims-toolbar > div button.active {
@@ -2684,7 +2686,7 @@
   align-items: center;
   gap: 7px;
   color: var(--purple);
-  font-size: 9px;
+  font-size: 14px;
   font-weight: 700;
 }
 .new-claim-button svg {
@@ -2713,22 +2715,22 @@
 }
 .claim-row small {
   color: #9d97a0;
-  font-size: 7px;
+  font-size: 13px;
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
 .claim-row strong {
-  font-size: 9px;
+  font-size: 14px;
   font-weight: 600;
 }
 .claim-reference strong {
   color: var(--purple);
   font-family: "Poppins";
-  font-size: 12px;
+  font-size: 15px;
 }
 .claim-activity strong {
   font-family: "Poppins";
-  font-size: 12px;
+  font-size: 15px;
 }
 .status-pill {
   width: max-content;
@@ -2737,7 +2739,7 @@
   gap: 6px;
   padding: 7px 10px;
   border-radius: 99px;
-  font-size: 8px;
+  font-size: 13px;
   font-weight: 700;
 }
 .status-pill i {
@@ -2792,18 +2794,18 @@
   gap: 3px;
 }
 .claims-help strong {
-  font-size: 10px;
+  font-size: 14px;
 }
 .claims-help span {
   color: #837b89;
-  font-size: 8px;
+  font-size: 13px;
 }
 .claims-help button {
   padding: 9px 13px;
   border-radius: 99px;
   background: white;
   color: var(--purple);
-  font-size: 8px;
+  font-size: 13px;
   font-weight: 700;
 }
 .claims-empty {
@@ -2816,7 +2818,7 @@
 .claims-empty p {
   margin-top: 6px;
   color: #8f8992;
-  font-size: 10px;
+  font-size: 14px;
 }
 
 @media (max-width: 900px) {
@@ -2979,7 +2981,7 @@
     border-left: 1px solid #e1dce2;
   }
   .details-metrics strong {
-    font-size: 14px;
+    font-size: 16px;
   }
   .claim-layout {
     grid-template-columns: 1fr;
@@ -3146,7 +3148,7 @@
 
 .eyebrow {
   color: var(--purple);
-  font-size: 11px;
+  font-size: 14px;
   letter-spacing: 1.7px;
 }
 
@@ -3190,7 +3192,7 @@
 
 .nav-links button {
   color: #564d62;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .login-button,
@@ -4377,11 +4379,11 @@
 .auth-visual-top > button:hover,
 .forgot-row button,
 .auth-switch button {
-  color: #8dd8ff;
+  color: #594080;
 }
 
 .mobile-login {
-  color: #8dd8ff !important;
+  color: #594080 !important;
 }
 
 .hero h1 em {
@@ -4393,4 +4395,174 @@
 .category-card .category-content small,
 .category-card .category-number {
   color: #aee8ff;
+}
+
+/* Account separation demo: customer profile and logout */
+.customer-session-controls { display:flex; align-items:center; gap:10px; }
+.customer-logout { border:1px solid #7357a6; border-radius:10px; padding:10px 13px; color:#594080; background:#fff; font-weight:700; font-size:14px; }
+.customer-profile-page { padding:70px 20px 110px; min-height:70vh; }
+.customer-profile-page h1 { font-size:clamp(30px,4vw,46px); font-weight:800; }
+.customer-profile-page > p { font-size:16px; }
+.customer-profile-card { max-width:680px; margin-top:30px; background:white; border:1px solid #e4dfeb; border-radius:18px; padding:28px; }
+.customer-profile-card h2 { font-size:24px; margin:0 0 20px; }
+.customer-profile-card label { display:flex; flex-direction:column; gap:8px; font-size:15px; font-weight:600; margin:18px 0; }
+.customer-profile-card input { border:1px solid #c8bfd1; border-radius:10px; padding:13px; background:#f8f6f2; width:100%; font-size:16px; }
+.customer-profile-note { color:#625d6a; font-size:14px; }
+.customer-profile-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+.customer-profile-actions button { background:#7357a6; color:white; border-radius:10px; padding:12px 16px; font-size:15px; font-weight:700; }
+@media(max-width:750px) { .customer-session-controls { gap:5px; } .customer-logout { font-size:13px; padding:8px; } .customer-profile-card { padding:20px; } }
+
+/* Public homepage: interactive Surprise Me picker */
+.surprise-panel { background:#f8f6f2; border:1px solid #e5ddea; border-radius:25px; padding:clamp(22px,4vw,48px); box-shadow:0 14px 38px rgba(33,26,48,.07); }
+.surprise-panel h2 { font-size:clamp(28px,3.4vw,43px); margin:12px 0; }
+.surprise-intro { font-size:17px; margin-bottom:25px; max-width:650px; }
+.surprise-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:17px; margin-bottom:24px; }
+.surprise-fields label { display:flex; flex-direction:column; gap:9px; font-size:16px; font-weight:650; color:#302941; }
+.surprise-fields input,.surprise-fields select { width:100%; min-width:0; padding:13px 14px; border:1px solid #c7bdd4; border-radius:11px; background:white; color:#292336; font-size:16px; }
+.surprise-fields input:focus-visible,.surprise-fields select:focus-visible { outline:3px solid #aee8ff; outline-offset:2px; }
+.surprise-shuffle { min-height:49px; font-size:17px; }
+.surprise-empty { background:white; border-radius:14px; padding:22px; margin-top:22px; }
+.surprise-empty strong { font-size:18px; }
+.surprise-result { display:grid; grid-template-columns:minmax(180px,40%) 1fr; border:1px solid #d8cbeb; border-radius:18px; overflow:hidden; margin-top:25px; background:white; }
+.surprise-result img { width:100%; height:100%; min-height:280px; object-fit:cover; }
+.surprise-result-content { padding:25px; display:flex; flex-direction:column; justify-content:center; gap:9px; }
+.surprise-result-tag { font-size:14px; color:#66518e; font-weight:750; }
+.surprise-result-content h3 { font-size:clamp(23px,2.5vw,31px); line-height:1.2; }
+.surprise-result-content p { font-size:16px; }
+.surprise-result-content small { font-size:14px; color:#625d6a; }
+.surprise-result-actions { display:flex; flex-wrap:wrap; gap:10px; margin:9px 0; }
+.surprise-result-actions button { font-size:16px; min-height:45px; }
+.surprise-all-deals { font-size:15px; margin-top:20px; }
+.surprise-all-deals button { text-decoration:underline; color:#604489; font-weight:700; font-size:15px; }
+@media(max-width:650px) { .surprise-fields { grid-template-columns:1fr; } .surprise-result { grid-template-columns:1fr; } .surprise-result img { height:190px; min-height:0; } .surprise-result-content { padding:20px; } }
+
+/* ==============================================================
+   Accessibility readability pass — November 2026
+   Based on Progress Report 02: 23 small-text alerts, 28 contrast
+   alerts, and one heading-level alert in the previous WAVE scan.
+   Keep GatherBH purple/lilac branding; improve readable text.
+   =============================================================== */
+:root {
+  --accessible-purple: #594080;   /* dark purple on white */
+  --accessible-muted: #625d6a;    /* muted dark text on white */
+  --accessible-blue: #8dd8ff;     /* reserve for dark backgrounds */
+}
+
+@layer base {
+  body { font-size: 17px; line-height: 1.65; }
+  button, input, select, textarea { font-size: inherit; }
+  :focus-visible { outline: 3px solid #594080; outline-offset: 3px; }
+}
+
+/* Global common controls — avoid the old tiny 13–14px labels */
+.nav-links button, .customer-nav nav button, .login-button,
+.primary-button, .secondary-button, .footer-button,
+.customer-logout, .footer-grid button, .footer-grid p,
+.deals-heading > button, .deal-footer button,
+.back-link, .new-claim-button, .claims-help button,
+.auth-switch button, .auth-tabs button, .auth-submit,
+.filter-control input, .filter-control select,
+.clear-filters, .surprise-button, .market-card-footer button,
+.market-price strong, .market-card-body h3,
+.claims-toolbar > div button, .claim-row strong,
+.claim-reference strong, .claim-activity strong {
+  font-size: 16px;
+}
+
+/* Metadata that should remain secondary but not microscopic */
+.eyebrow, .footer-cta span, .footer-grid h4,
+.hero-proof p, .hero-proof strong, .mini-stat span, .step p,
+.deal-footer small, .deal-footer del, .deal-badge, .claim-toast,
+.customer-account strong, .customer-account small,
+.market-card-image > span, .market-card-image > small,
+.market-card-body > p, .market-location, .market-price small,
+.market-price em, .market-card-footer > span,
+.browse-count span, .filter-control b,
+.results-heading p, .results-heading span,
+.claim-total span, .claim-summary > div > span,
+.claim-summary p, .claim-summary li small,
+.claims-stats span, .claims-hero p,
+.auth-heading > span, .auth-quote span,
+.surprise-intro, .surprise-result-tag, .surprise-result-content small,
+.surprise-all-deals, .surprise-all-deals button,
+.customer-profile-note, .customer-profile-card label {
+  font-size: 16px;
+}
+
+/* Essential paragraphs & activity descriptions */
+.hero-copy > p, .how-intro > p, .step p, .empty-state p,
+.market-empty p, .details-content p, .auth-heading p,
+.customer-profile-page > p, .surprise-result-content p {
+  font-size: 17px;
+}
+
+/* Readable larger headings and form inputs */
+.market-card-body h3 { font-size: 20px; line-height: 1.4; }
+.step h3 { font-size: 23px; }
+.customer-profile-card h2 { font-size: 26px; }
+.surprise-fields label { font-size: 17px; }
+.surprise-fields input, .surprise-fields select,
+.customer-profile-card input, .auth-page input, .auth-page select {
+  font-size: 17px;
+}
+.surprise-shuffle, .surprise-result-actions button { font-size: 17px; }
+.surprise-result-content h3 { font-size: clamp(25px, 2.5vw, 34px); }
+
+/* WCAG contrast: sky blue works on charcoal, NOT cream / white.
+   Earlier broad accent rule made light cards and inputs nearly illegible. */
+.logo b, .eyebrow, .nav-links button:hover,
+.mobile-back, .step-number, .footer-cta span,
+.deals-heading > button:hover, .customer-nav nav button:hover,
+.customer-nav nav button.active, .customer-account > span,
+.browse-title-row h1 em, .browse-count strong,
+.filter-control b, .clear-filters:hover, .surprise-button,
+.results-heading p, .market-card-image > span,
+.market-card-body > p, .market-price strong,
+.market-card-footer button, .try-again,
+.back-link:hover, .details-business, .details-metrics strong,
+.claim-total strong, .claims-toolbar > div button.active,
+.new-claim-button, .claim-reference strong,
+.claims-help button, .auth-heading > span,
+.forgot-row button, .auth-switch button,
+.surprise-result-tag, .surprise-all-deals button {
+  color: var(--accessible-purple);
+}
+.mobile-login { color: var(--accessible-purple) !important; }
+.hero h1 em {
+  color: var(--accessible-purple);
+  -webkit-text-fill-color: var(--accessible-purple);
+}
+.hero-proof p span, .mini-stat span, .customer-account small,
+.market-location, .market-price small, .market-price em,
+.market-card-footer > span, .claims-toolbar > div button,
+.claim-total span, .surprise-result-content small {
+  color: var(--accessible-muted);
+}
+
+/* Restore intended luminous blue accents ONLY on charcoal/dark areas */
+.logo-light b, .floating-deal span, .deal-meta,
+.deal-footer strong, .deal-footer button,
+.claim-summary > div > span, .claim-summary p,
+.auth-visual-top > button:hover {
+  color: var(--accessible-blue);
+}
+/* Dark card badge must use dark ink on pale background */
+.claim-toast { color: var(--accessible-purple); }
+/* Dark section labels on light surfaces */
+.customer-account > span, .market-card-image > span, .step-number {
+  color: var(--accessible-purple);
+}
+/* Pale accent on purple is below 4.5:1, use white for solid buttons */
+.login-button, .primary-button, .auth-submit,
+.customer-profile-actions button, .business-actions button {
+  color: #ffffff;
+}
+/* Status and form visual cues are not color-only */
+input::placeholder, textarea::placeholder { color: #625d6a; opacity: 1; }
+
+@media (max-width: 750px) {
+  .customer-logout { font-size: 15px; }
+  .customer-nav nav { gap: 14px; }
+  .customer-session-controls { flex-wrap: wrap; }
+  .customer-profile-page { padding-block: 45px 75px; }
 }
