@@ -58,8 +58,7 @@ function Hero({ onExplore }: { onExplore: () => void }) {
           <em>Better together.</em>
         </h1>
         <p>
-          Discover exciting group activities, compare exclusive deals, and make every outing
-          unforgettable.
+          Discover group activities and exclusive deals across Bahrain.
         </p>
         <div className="hero-actions">
           <button className="primary-button" onClick={onExplore}>
@@ -85,7 +84,7 @@ function Hero({ onExplore }: { onExplore: () => void }) {
           <p>
             <strong>4.9</strong> average rating
             <br />
-            <span>from happy group planners</span>
+            <span>illustrative demo figures</span>
           </p>
         </div>
       </div>
@@ -94,7 +93,6 @@ function Hero({ onExplore }: { onExplore: () => void }) {
         <span className="hero-sticker" aria-hidden="true">✦ MADE FOR THE CREW</span>
         <div className="collage-main">
           <img alt="Friends enjoying dinner together" src={photos.dining} />
-          <span className="photo-label">Dinner with the whole crew</span>
         </div>
         <div className="collage-side top">
           <img alt="Friends enjoying cinema snacks" src={photos.cinema} />
@@ -103,9 +101,9 @@ function Hero({ onExplore }: { onExplore: () => void }) {
           <img alt="Colourful bowling alley" src={photos.recreation} />
         </div>
         <div className="floating-deal">
-          <span>Group deal</span>
-          <strong>Save up to 35%</strong>
-          <small>when you book together</small>
+          
+          <strong>More fun. Less spending.</strong>
+          
         </div>
         <div className="lavender-orbit" />
       </div>
@@ -116,7 +114,7 @@ function Hero({ onExplore }: { onExplore: () => void }) {
 function SearchBar({ query, setQuery }: { query: string; setQuery: (value: string) => void }) {
   return (
     <div className="search-wrap">
-      <div className="search-bar">
+      <form className="search-bar" onSubmit={(event) => { event.preventDefault(); document.getElementById("deals")?.scrollIntoView({ behavior: "smooth" }); }}>
         <SearchIcon />
         <input
           aria-label="Search activities"
@@ -124,16 +122,12 @@ function SearchBar({ query, setQuery }: { query: string; setQuery: (value: strin
           placeholder="What would your group love to do?"
           value={query}
         />
-        <button
-          onClick={() => document.getElementById("deals")?.scrollIntoView({ behavior: "smooth" })}
-        >
-          Search activities
-        </button>
-      </div>
+        <button type="submit">Search activities</button>
+      </form>
       <div className="quick-search">
         <span>Popular:</span>
         {["Brunch", "Movie night", "Bowling"].map((item) => (
-          <button key={item} onClick={() => setQuery(item)}>
+          <button key={item} onClick={() => { setQuery(item); document.getElementById("deals")?.scrollIntoView({ behavior: "smooth" }); }}>
             {item}
           </button>
         ))}
@@ -166,7 +160,7 @@ function Categories({ setQuery, offers }: { setQuery: (value: string) => void; o
               document.getElementById("deals")?.scrollIntoView({ behavior: "smooth" });
             }}
           >
-            <img alt={`${category.title} group activity`} src={category.image} />
+            <img alt={`${category.title} group activity`} src={category.image} loading="lazy" decoding="async" />
             <div className="category-overlay" />
             <span className="category-number">0{index + 1}</span>
             <div className="category-content">
@@ -189,7 +183,8 @@ function Deals({ query, setQuery, offers, onChoose }: { query: string; setQuery:
 
   const visibleDeals = useMemo(() => {
     const normalized = query.toLowerCase().trim();
-    return offers.filter(offer => !normalized || `${offer.title} ${offer.business} ${offer.category} ${offer.location} ${offer.description}`.toLowerCase().includes(normalized)).map(offer => ({ ...offer, venue: offer.business, group: `${offer.minGroup}–${offer.maxGroup} people`, badge: "Group offer" }));
+    const searchTerm = normalized === "movie night" ? "cinema" : normalized;
+    return offers.filter(offer => !normalized || `${offer.title} ${offer.business} ${offer.category} ${offer.location} ${offer.description}`.toLowerCase().includes(searchTerm)).map(offer => ({ ...offer, venue: offer.business, group: `${offer.minGroup}–${offer.maxGroup} people`, badge: "Group offer" }));
   }, [query, offers]);
 
   return (
@@ -200,7 +195,8 @@ function Deals({ query, setQuery, offers, onChoose }: { query: string; setQuery:
             <div className="eyebrow light">
               <span /> Handpicked for your crew
             </div>
-            <h2>Featured group offers</h2>
+            <h2>{query.trim() ? `Results for “${query.trim()}”` : "Featured group offers"}</h2>
+            <p className="home-result-count" role="status">{visibleDeals.length} {visibleDeals.length === 1 ? "offer" : "offers"} found</p>
           </div>
           <button onClick={() => setQuery("")}>
             View all offers <Arrow />
@@ -219,7 +215,7 @@ function Deals({ query, setQuery, offers, onChoose }: { query: string; setQuery:
             {visibleDeals.map((deal) => (
               <article className="deal-card" key={deal.id}>
                 <div className="deal-image">
-                  <img alt={deal.title} src={deal.image} />
+                  <img alt={deal.title} src={deal.image} loading="lazy" decoding="async" />
                   <span className="deal-badge">{deal.badge}</span>
                   <button
                     aria-label={`${saved.includes(deal.title) ? "Remove" : "Save"} ${deal.title}`}
@@ -256,7 +252,8 @@ function Deals({ query, setQuery, offers, onChoose }: { query: string; setQuery:
                   <div className="deal-footer">
                     <div>
                       <small>Group price</small>
-                      <strong>BHD {deal.price.toFixed(2)}</strong>
+                      <strong>BHD {deal.price.toFixed(3)}</strong>
+                      <small>From BHD {(deal.price / deal.maxGroup).toFixed(3)} / person</small>
                       
                     </div>
                     <button onClick={() => onChoose(deal)}>
@@ -273,7 +270,7 @@ function Deals({ query, setQuery, offers, onChoose }: { query: string; setQuery:
   );
 }
 
-function HowItWorks() {
+function HowItWorks({ offerCount }: { offerCount: number }) {
   const steps = [
     {
       number: "01",
@@ -288,7 +285,7 @@ function HowItWorks() {
     {
       number: "03",
       title: "Claim",
-      text: "Secure your deal in a few taps, then show up and enjoy together.",
+      text: "Submit a claim, wait for approval, and present your reference at the business.",
     },
   ];
   return (
@@ -307,7 +304,7 @@ function HowItWorks() {
           experiences into one beautiful place.
         </p>
         <div className="mini-stat">
-          <strong>54+</strong>
+          <strong>{offerCount}</strong>
           <span>
             group offers
             <br />
@@ -380,22 +377,16 @@ function Footer({ onAuth }: { onAuth: () => void }) {
             <h3>For business</h3>
             <button onClick={onAuth}>List your business</button>
             <button onClick={onAuth}>Partner login</button>
-            <button>Support</button>
+            
           </div>
           <div>
-            <h3>Stay in the loop</h3>
-            <p>Fresh plans and group deals, delivered.</p>
-            <div className="newsletter">
-              <input aria-label="Email for newsletter" placeholder="Your email" type="email" />
-              <button aria-label="Subscribe">
-                <Arrow />
-              </button>
-            </div>
+            <h3>About GatherBH</h3>
+            <p>Academic prototype with simulated businesses and offers. No online payments or real bookings.</p>
           </div>
         </div>
         <div className="section-shell footer-bottom">
           <span>© 2026 Gather BH. Made in Bahrain.</span>
-          <span>Privacy &nbsp;&nbsp; Terms</span>
+          <span>COSC485 WEB ENGINEERING FINAL PROJECT</span>
         </div>
       </div>
     </footer>
@@ -414,12 +405,12 @@ export function HomePage({ onNavigate, onChoose }: { onNavigate: (page: Page) =>
         <div className="section-shell">
           <SearchBar query={query} setQuery={setQuery} />
         </div>
-        <SurprisePicker offers={offers} onChoose={onChoose} onNavigate={onNavigate} />
-        <Categories setQuery={setQuery} offers={offers} />
         {loading && <p role="status">Loading offers…</p>}
         {error && <p role="alert">Unable to load offers: {error}</p>}
         {!loading && !error && <Deals query={query} setQuery={setQuery} offers={offers} onChoose={onChoose} />}
-        <HowItWorks />
+        <SurprisePicker offers={offers} onChoose={onChoose} onNavigate={onNavigate} />
+        <Categories setQuery={setQuery} offers={offers} />
+        <HowItWorks offerCount={offers.length} />
       </main>
       <Footer onAuth={() => onNavigate("auth")} />
     </>

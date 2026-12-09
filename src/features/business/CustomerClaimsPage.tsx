@@ -20,30 +20,30 @@ export function CustomerClaimsPage({
 
       <div className="business-panel">
         <div className="business-table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Reference</th>
-                <th>Customer</th>
-                <th>Offer</th>
-                <th>People</th>
-                <th>Status</th>
-                <th>Actions</th>
+          <table role="table">
+            <thead role="rowgroup">
+              <tr role="row">
+                <th role="columnheader" scope="col">Reference</th>
+                <th role="columnheader" scope="col">Customer</th>
+                <th role="columnheader" scope="col">Offer</th>
+                <th role="columnheader" scope="col">People</th>
+                <th role="columnheader" scope="col">Status</th>
+                <th role="columnheader" scope="col">Actions</th>
               </tr>
             </thead>
-            <tbody>
+            <tbody role="rowgroup">
               {claims.map((claim) => (
-                <tr key={claim.reference}>
-                  <td>{claim.reference}</td>
-                  <td>{claim.customer}</td>
-                  <td>{claim.offer}</td>
-                  <td>{claim.groupSize}</td>
-                  <td>
+                <tr role="row" key={claim.reference}>
+                  <td role="cell" data-label="Reference">{claim.reference}</td>
+                  <td role="cell" data-label="Customer">{claim.customer}</td>
+                  <td role="cell" data-label="Offer">{claim.offer}</td>
+                  <td role="cell" data-label="People">{claim.groupSize}</td>
+                  <td role="cell" data-label="Status">
                     <span className={`business-status ${claim.status.toLowerCase()}`}>
                       {claim.status}
                     </span>
                   </td>
-                  <td>
+                  <td role="cell" data-label="Actions">
                     <div className="business-inline-actions">
                       {claim.status === "Pending" && (
                         <>
@@ -99,8 +99,8 @@ export function CustomerClaimsPage({
               ))}
 
               {!claims.length && (
-                <tr>
-                  <td colSpan={6}>No customer claims yet.</td>
+                <tr role="row">
+                  <td role="cell" colSpan={6}>No customer claims yet.</td>
                 </tr>
               )}
             </tbody>

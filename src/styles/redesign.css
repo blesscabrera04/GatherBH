@@ -1,0 +1,219 @@
+/* GatherBH final interface: shared typography, consistent media and accessible layouts. */
+:root { --font-heading: "Plus Jakarta Sans", system-ui, sans-serif; --font-body: "DM Sans", system-ui, sans-serif; }
+body, .business-app { font-family: var(--font-body); font-weight: 400; }
+h1,h2,h3,h4,h5,h6,.business-app h1,.business-app h2 { font-family: var(--font-heading); font-weight: 700; letter-spacing: -.035em; }
+button, input, select, textarea { font-family: var(--font-body); }
+button, .nav-links button, .business-nav button, .hero-actions button, .login-button, .primary-button, .secondary-button { font-weight: 600; }
+.hero { min-height: 0; padding-top: 120px; padding-bottom: 40px; gap: clamp(24px,4vw,56px); }
+.hero h1 { font-size: clamp(40px,4.7vw,65px); line-height: 1.12; font-weight: 700; letter-spacing: -.052em; }
+.hero-copy > p { max-width: 510px; }
+.hero-collage .collage-main, .hero-collage .collage-side.top, .hero-collage .collage-side.bottom { border-radius: 24px; }
+.hero-collage img { object-fit: cover; }
+.hero .floating-deal { width: min(228px,65%); transform: rotate(3deg); padding: 16px; border-radius: 18px; background: #fffaf3; }
+.hero .floating-deal strong { font-size: 21px; line-height: 1.25; }
+.hero .floating-deal small { font-size: 14px; color: #514b59; }
+.hero-sticker { font-weight: 700; }
+.search-wrap { margin-bottom: 30px; }
+#deals,#surprise-picker,#how-it-works { scroll-margin-top: 110px; }
+.home-result-count { color: #f0e7ff; font-size: 16px; margin-top: 8px; }
+.deals-section { padding-block: clamp(38px,6vw,76px); }
+.deal-image,.market-card-image { aspect-ratio: 4 / 3; height: auto; overflow: hidden; }
+.deal-image img,.market-card-image img { width: 100%; height: 100%; object-fit: cover; }
+.deal-footer { flex-wrap: wrap; gap: 12px; }
+.surprise-section { padding-block: clamp(36px,6vw,75px); }
+.surprise-panel { border-radius: 26px; box-shadow: 0 12px 36px #39265b18; }
+.surprise-panel h2 { font-weight: 700; font-size: clamp(30px,3.6vw,46px); }
+.surprise-panel::after { opacity: .45; }
+.surprise-result { display: grid; grid-template-columns: minmax(0,40%) minmax(0,1fr); align-items: center; }
+.surprise-result > img { display: block; width: 100%; height: auto; min-height: 0; max-height: none; aspect-ratio: 4 / 3; object-fit: cover; object-position: center; }
+.surprise-result-content { min-width: 0; overflow-wrap: anywhere; }
+.surprise-result-actions { flex-wrap: wrap; }
+.claims-stats { display: flex; flex-wrap: wrap; gap: 12px; }
+.claims-stats > div { flex: 1 1 105px; min-width: 0; }
+.claim-row > div { min-width: 0; overflow-wrap: anywhere; }
+.claim-reference small { text-transform: none; letter-spacing: normal; color: #514b59; }
+.status-pill.redeemed,.business-status.redeemed { color: #185b57; background: #d8f0eb; }
+.status-pill.redeemed i { background: #185b57; }
+.business-app .business-header { background: #39265b; }
+.business-app .business-layout { grid-template-columns: 230px minmax(0,1fr); }
+.business-app .business-nav { background: #eee8f7; }
+.business-app .business-main { min-width: 0; padding: clamp(20px,4vw,48px); }
+.business-app .business-metrics { grid-template-columns: repeat(auto-fit,minmax(150px,1fr)); }
+.business-app .business-metrics > div { border: 1px solid #ded4eb; border-radius: 18px; background: #fff; box-shadow: 0 8px 24px #39265b0d; }
+.business-app .business-panel { min-width: 0; border-radius: 18px; }
+.business-app td { overflow-wrap: anywhere; }
+.business-app .business-form textarea { width: 100%; min-height: 110px; border: 1.5px solid #81728c; border-radius: 12px; padding: 12px; background: #fff; }
+.business-app .business-form label { min-width: 0; }
+.business-app button:disabled,button:disabled { cursor: not-allowed; }
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible { outline: 3px solid #946119; outline-offset: 3px; }
+@media(max-width:900px) {
+  .hero { grid-template-columns: minmax(0,1fr); padding-top: 115px; }
+  .business-app .business-layout { grid-template-columns: minmax(0,1fr); }
+  .business-app .business-nav { flex-direction: row; flex-wrap: wrap; }
+  .business-app .business-nav button { width: auto; }
+}
+@media(max-width:650px) {
+  .hero { padding-top: 105px; padding-bottom: 24px; }
+  .hero h1 { font-size: clamp(34px,9vw,48px); }
+  .hero-collage { min-height: 350px; }
+  .hero-collage .collage-main { height: 300px; min-height: 0; }
+  .hero-collage .collage-side.top,.hero-collage .collage-side.bottom { height: 140px; min-height: 0; }
+  .hero-collage .collage-side.bottom { top: 158px; }
+  .hero .floating-deal { width: 170px; }
+  .hero .floating-deal strong { font-size: 17px; }
+  .surprise-result { grid-template-columns: minmax(0,1fr); }
+  .surprise-result > img { height: auto; min-height: 0; aspect-ratio: 4 / 3; }
+  .surprise-result-content { padding: 20px; }
+  .claims-stats > div { flex-basis: 40%; }
+  .business-app .business-form { grid-template-columns: minmax(0,1fr); }
+  .business-app .business-panel { padding: 16px; }
+  .business-app .business-metrics { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .business-app .business-metrics > div { padding: 14px; }
+  .business-app .business-metrics strong { font-size: 28px; }
+}
+/* Additional shared refinements across customer and authentication screens. */
+.search-wrap { margin-top: 0; }
+.market-card-footer { flex-wrap: wrap; gap: 12px; }
+.surprise-image { aspect-ratio: 4 / 3; height: auto; min-height: 0; align-self: center; }
+.surprise-image img { width: 100%; height: 100%; object-fit: cover; }
+.customer-profile-card, .filter-section, .terms-box { border-radius: 18px; }
+.customer-profile-card { box-shadow: 0 10px 32px #39265b0d; }
+.auth-submit, .claim-button, .footer-button, .business-app button { font-weight: 600; }
+.auth-page input, .filter-control input, .filter-control select { min-width: 0; }
+@media (max-width: 650px) {
+  .business-app .business-table-wrap { overflow: visible; }
+  .business-app table, .business-app tbody { display: block; min-width: 0; width: 100%; }
+  .business-app thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .business-app tbody tr { display: block; border: 1px solid #ded4eb; border-radius: 12px; margin-bottom: 12px; padding: 10px; }
+  .business-app td[data-label] { display: grid; grid-template-columns: minmax(75px, 34%) minmax(0, 1fr); align-items: start; gap: 10px; padding: 9px 4px; }
+  .business-app td[data-label]::before { content: attr(data-label); font-weight: 600; color: #514b59; }
+  .business-app td:last-child { border-bottom: 0; }
+  .business-app .business-status { justify-self: start; }
+  .business-app .business-inline-actions { min-width: 0; }
+  .business-app .business-inline-actions button { max-width: 100%; }
+  .auth-page .field input { max-width: 100%; }
+}
+
+/* Refined floating promotional card */
+.floating-deal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 190px;
+  min-height: 0;
+  height: auto;
+  padding: 20px 16px;
+}
+
+.floating-deal strong {
+  display: block;
+  width: 100%;
+  margin: 0;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+}
+
+/* ===== Final Business Portal Design ===== */
+
+.business-app {
+  background: #faf7f5;
+}
+
+/* Header */
+
+.business-app .business-header {
+  background: #ffffff;
+  color: #352454;
+  border-bottom: 1px solid #ded3eb;
+  box-shadow: 0 4px 20px rgba(53, 36, 84, 0.05);
+}
+
+.business-app .business-brand {
+  color: #352454;
+}
+
+.business-app .business-subtitle {
+  color: #655b70;
+}
+
+.business-app .business-home {
+  background: #352454;
+  color: #ffffff;
+  border: 1px solid #352454;
+  border-radius: 30px;
+}
+
+/* Main background */
+
+.business-app .business-main {
+  background: linear-gradient(
+    135deg,
+    #fcf5f5 0%,
+    #f7effb 50%,
+    #e9dcfa 100%
+  );
+  min-width: 0;
+}
+
+/* Sidebar */
+
+.business-app .business-nav {
+  background: #eee7f8;
+  border-right: 1px solid #ded3eb;
+}
+
+.business-app .business-nav button {
+  border-left: 4px solid transparent;
+  border-radius: 14px;
+}
+
+.business-app .business-nav button.selected {
+  background: #352454;
+  color: #ffffff;
+  border-left-color: #ffd66b;
+}
+
+/* Final business portal refinements */
+.business-app .business-nav button:not(.selected):hover { background: #fff0bb; color: #352454; }
+.business-app .business-eyebrow { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: #62438c; border: none; box-shadow: none; transform: none; padding: 0; font-size: 13px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
+.business-app .business-eyebrow::before { content: ""; width: 25px; height: 3px; background: #e0ae25; border-radius: 4px; }
+.business-app .business-main h1 { color: #352454; letter-spacing: -.045em; }
+.business-app .business-panel { background: #fff; border: 1px solid #d9cbe8; border-radius: 22px; box-shadow: 0 8px 24px rgba(53,36,84,.06); }
+.business-app input, .business-app select, .business-app textarea { border-radius: 12px; background: #fff; }
+.business-app input:focus, .business-app select:focus, .business-app textarea:focus { border-color: #7357a6; outline: 2px solid #7357a6; outline-offset: 2px; }
+.business-app button[type="submit"] { background: #ffd66b; color: #352454; border: 2px solid #352454; border-radius: 30px; box-shadow: 3px 3px 0 #352454; font-weight: 700; transition: background .2s ease; }
+.business-app button[type="submit"]:hover:not(:disabled) { background: #ffca45; }
+.business-app .business-disclaimer { display: none; }
+@media (max-width:768px) {
+ .business-app .business-header { padding: 18px; }
+ .business-app .business-main { padding: 24px 16px; }
+ .business-app .business-panel { border-radius: 16px; }
+ .business-app .business-table-wrap { overflow-x: auto; }
+ .business-app .business-subtitle { overflow-wrap: anywhere; }
+}
+
+/* Prevent horizontal page overflow on mobile */
+@media (max-width: 768px) {
+  html, body, #root {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  .hero,
+  .hero-collage,
+  .section-shell,
+  .search-wrap,
+  .deals-section,
+  .surprise-section {
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  img {
+    max-width: 100%;
+  }
+}

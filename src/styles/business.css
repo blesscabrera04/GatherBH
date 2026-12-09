@@ -1,4 +1,4 @@
-.business-app { background:#f8f6f2; color:#24212d; min-height:100vh; font-family:Inter,Arial,sans-serif; font-size:16px; line-height:1.6; }
+.business-app { background:#f8f6f2; color:#24212d; min-height:100vh; font-family:"DM Sans",Arial,sans-serif; font-size:16px; line-height:1.6; }
 .business-app * { box-sizing:border-box; }
 .business-header { background:#24212d; color:white; display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:1rem 3vw; }
 .business-brand { font-size:1.5rem; font-weight:800; display:block; }

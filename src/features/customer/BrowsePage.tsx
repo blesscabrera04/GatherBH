@@ -50,7 +50,8 @@ export function BrowsePage({
 
   const pickSurprise = () => {
     if (!filteredOffers.length) return;
-    setSurprise(filteredOffers[Math.floor(Math.random() * filteredOffers.length)]);
+    const choices = filteredOffers.length > 1 && surprise ? filteredOffers.filter(offer => offer.id !== surprise.id) : filteredOffers;
+    setSurprise(choices[Math.floor(Math.random() * choices.length)]);
   };
 
   const viewOffer = (offer: MarketplaceOffer) => {
@@ -112,7 +113,7 @@ export function BrowsePage({
                 <UsersIcon />
                 <select value={groupSize} onChange={(event) => setGroupSize(event.target.value)}>
                   <option value="">Any size</option>
-                  {[3, 4, 5, 6, 7, 8, 9, 10].map((size) => (
+                  {[2, 3, 4, 5, 6, 7, 8, 9, 10].map((size) => (
                     <option key={size} value={size}>
                       {size} people
                     </option>

@@ -8,6 +8,7 @@ import "./styles/typography.css";
 import "./styles/components.css";
 import "./styles/refresh.css";
 import "./styles/polish.css";
+import "./styles/redesign.css";
 import "./lib/supabase";
 
 ReactDOM.createRoot(document.getElementById("root")!).render(

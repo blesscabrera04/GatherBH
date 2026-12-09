@@ -1,11 +1,11 @@
 import type { MarketplaceOffer, CustomerClaim } from "../types";
 export const photos = {
   dining:
-    "https://images.unsplash.com/photo-1699730148132-1409a3728479?auto=format&fit=crop&w=1400&q=85",
+    "https://images.pexels.com/photos/7444790/pexels-photo-7444790.jpeg?auto=compress&cs=tinysrgb&w=1000",
   cinema:
-    "https://images.unsplash.com/photo-1608170825938-a8ea0305d46c?auto=format&fit=crop&w=1200&q=85",
+    "https://images.pexels.com/photos/8263322/pexels-photo-8263322.jpeg?auto=compress&cs=tinysrgb&w=1000",
   recreation:
-    "https://images.unsplash.com/photo-1763819527303-54f4dee70709?auto=format&fit=crop&w=1200&q=85",
+    "https://images.pexels.com/photos/7429513/pexels-photo-7429513.jpeg?auto=compress&cs=tinysrgb&w=1000",
   food: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85",
   celebration:
     "https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=1200&q=85",

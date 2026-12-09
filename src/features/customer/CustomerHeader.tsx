@@ -39,6 +39,7 @@ export function CustomerHeader({ page, onNavigate }: { page: Page; onNavigate: (
           className={`menu-button ${open ? "open" : ""}`}
           onClick={() => setOpen(!open)}
           aria-label="Toggle navigation"
+          aria-expanded={open}
         >
           <span />
           <span />

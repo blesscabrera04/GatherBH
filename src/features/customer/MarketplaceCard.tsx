@@ -24,7 +24,7 @@ export function MarketplaceCard({
   return (
     <article className="market-card">
       <div className="market-card-image">
-        <img src={offer.image} alt={offer.title} />
+        <img src={offer.image} alt={offer.title} loading="lazy" decoding="async" />
         <span>{offer.category}</span>
         <small>{offer.location}</small>
       </div>

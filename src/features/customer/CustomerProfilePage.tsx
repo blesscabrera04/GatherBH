@@ -14,7 +14,7 @@ export function CustomerProfilePage({ onNavigate, email }: { onNavigate: (page: 
           <h2>Account Information</h2>
           <label>Email address<input readOnly value={email} /></label>
           <label>Account type<input readOnly value="Customer" /></label>
-          <p className="customer-profile-note">This is a demo account. Real account details will be stored after Supabase integration.</p>
+          <p className="customer-profile-note">Your account is connected to GatherBH. Manage your activity claims from My Claims.</p>
           <div className="customer-profile-actions">
             <button onClick={() => onNavigate("browse")}>Explore Deals</button>
             <button onClick={() => onNavigate("claims")}>My Claims</button>

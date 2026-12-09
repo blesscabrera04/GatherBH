@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap");
 @import "tailwindcss";
 
 :root {
@@ -17,7 +17,7 @@
   body {
     background: var(--cream);
     color: var(--charcoal);
-    font-family: "Inter", sans-serif;
+    font-family: "DM Sans", sans-serif;
     font-size: 16px;
     line-height: 1.6;
     min-width: 320px;
@@ -26,7 +26,7 @@
   h2,
   h3,
   h4 {
-    font-family: "Poppins", sans-serif;
+    font-family: "Plus Jakarta Sans", sans-serif;
   }
   button,
   a,
@@ -66,7 +66,7 @@
   align-items: baseline;
   gap: 4px;
   color: var(--charcoal);
-  font-family: "Poppins";
+  font-family: "Plus Jakarta Sans";
   font-size: 22px;
   font-weight: 700;
   letter-spacing: -0.7px;
@@ -357,7 +357,7 @@
 }
 .floating-deal strong {
   margin-top: 6px;
-  font-family: "Poppins";
+  font-family: "Plus Jakarta Sans";
   font-size: 18px;
 }
 .floating-deal small {
@@ -687,7 +687,7 @@
 }
 .deal-footer strong {
   color: var(--purple);
-  font-family: "Poppins";
+  font-family: "Plus Jakarta Sans";
   font-size: 19px;
 }
 .deal-footer del {
@@ -760,7 +760,7 @@
 }
 .mini-stat strong {
   color: var(--purple);
-  font-family: "Poppins";
+  font-family: "Plus Jakarta Sans";
   font-size: 31px;
 }
 .mini-stat span {
@@ -792,7 +792,7 @@
   border-radius: 50%;
   background: white;
   color: var(--purple);
-  font-family: "Poppins";
+  font-family: "Plus Jakarta Sans";
   font-size: 15px;
   font-weight: 600;
   box-shadow: 0 8px 25px rgba(57, 46, 64, 0.09);
@@ -995,7 +995,7 @@
 }
 .auth-quote p {
   color: #ddd8df;
-  font-family: "Poppins";
+  font-family: "Plus Jakarta Sans";
   font-size: 15px;
   line-height: 1.6;
 }
@@ -1724,7 +1724,7 @@
 }
 .browse-count strong {
   color: var(--purple);
-  font-family: "Poppins";
+  font-family: "Plus Jakarta Sans";
   font-size: 42px;
   line-height: 1;
 }
@@ -1992,12 +1992,12 @@
 .market-price strong {
   margin-top: 3px;
   color: var(--purple);
-  font-family: "Poppins";
+  font-family: "Plus Jakarta Sans";
   font-size: 15px;
 }
 .market-price em {
   color: #8c8690;
-  font-family: "Inter";
+  font-family: "DM Sans";
   font-size: 13px;
   font-style: normal;
   font-weight: 500;
@@ -2285,7 +2285,7 @@
 .details-metrics strong {
   margin-top: 5px;
   color: var(--purple);
-  font-family: "Poppins";
+  font-family: "Plus Jakarta Sans";
   font-size: 17px;
 }
 .details-metrics span {
@@ -2418,7 +2418,7 @@
   text-align: center;
   color: var(--charcoal);
   background: white;
-  font-family: "Poppins";
+  font-family: "Plus Jakarta Sans";
   font-size: 18px;
   -moz-appearance: textfield;
 }
@@ -2456,7 +2456,7 @@
 .claim-total strong {
   margin-top: 4px;
   color: var(--purple);
-  font-family: "Poppins";
+  font-family: "Plus Jakarta Sans";
   font-size: 15px;
 }
 .claim-summary {
@@ -2583,7 +2583,7 @@
 }
 .reference-card strong {
   margin-top: 4px;
-  font-family: "Poppins";
+  font-family: "Plus Jakarta Sans";
   font-size: 19px;
   letter-spacing: 0.5px;
 }
@@ -2638,7 +2638,7 @@
 }
 .claims-stats strong {
   color: #d3c4e9;
-  font-family: "Poppins";
+  font-family: "Plus Jakarta Sans";
   font-size: 22px;
 }
 .claims-stats span {
@@ -2725,11 +2725,11 @@
 }
 .claim-reference strong {
   color: var(--purple);
-  font-family: "Poppins";
+  font-family: "Plus Jakarta Sans";
   font-size: 15px;
 }
 .claim-activity strong {
-  font-family: "Poppins";
+  font-family: "Plus Jakarta Sans";
   font-size: 15px;
 }
 .status-pill {
