@@ -217,3 +217,22 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
     max-width: 100%;
   }
 }
+/* Final WAVE accessibility contrast improvements */
+.search-bar input::placeholder { color: #514b59; opacity: 1; }
+.quick-search span { color: #514b59; }
+.deals-section .deal-card .deal-body { color: #39265b; }
+.deals-section .deal-card .deal-body p,
+.deals-section .deal-card .deal-body small,
+.deals-section .deal-card .deal-meta,
+.deals-section .deal-card .deal-meta span,
+.deals-section .deal-card .deal-footer small { color: #514b59; opacity: 1; }
+.deals-section .deal-badge { background: #ad3051; color: #fff; }
+.category-card .category-content { background: #30223f; border-radius: 12px; padding: 12px; }
+.category-card .category-content h3,
+.category-card .category-content p,
+.category-card .category-content small { color: #fff; opacity: 1; }
+.category-card .category-number { background: #39265b; color: #fff; opacity: 1; }
+.how-intro strong { color: #594080; }
+.footer-main .logo,
+.footer-main .logo b,
+.footer-main .logo span { color: #39265b; }
