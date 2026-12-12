@@ -1,46 +1,30 @@
-# GatherBH — Front-End Skeleton
+# GatherBH — feature-based React frontend
 
-COSC 485: Web Engineering — Prototype
+This is a refactor of the GatherBH demo prototype, **not** a new backend.
 
-This is the **front-end-only** React skeleton for the Smart Group Activity Planning and Deals Web Application. It is a standard Vite/React project.
+## Run on Mac / VS Code
+1. Open this `GatherBH` folder in VS Code.
+2. In Terminal run `npm install` (first time only).
+3. Run `npm run dev`, then open the URL displayed.
+4. Run `npm run build` before submitting.
 
-## Technologies
+## Where to edit
+- `src/features/public/HomePage.tsx`: public landing page
+- `src/features/auth/AuthPage.tsx`: login and registration demo
+- `src/features/auth/SessionContext.tsx`: temporary signed-in account state
+- `src/features/customer/`: customer screens and navigation
+- `src/features/business/BusinessPortal.tsx`: business layout, state and navigation
+- `src/features/business/DashboardPage.tsx`, `ManageOffersPage.tsx`, `CustomerClaimsPage.tsx`, `BusinessProfilePage.tsx`: individual business pages
+- `src/features/business/businessData.ts`: sample business data
+- `src/components/Icons.tsx`: shared icons and logo
+- `src/data/marketplace.ts`: sample activities and customer claims
+- `src/types/index.ts`: common TypeScript types
+- `src/app/App.tsx`: page selection and account routing
+- `src/styles/index.css` and `src/styles/business.css`: website appearance
 
-- React, TypeScript, Vite
-- Tailwind CSS and project CSS
-- Sample business and group-deal data
-
-## Run locally
-
-Install Node.js, then run:
-
-```bash
-npm install
-npm run dev
-```
-
-Open the local URL printed in the terminal (usually `http://localhost:5173`).
-
-To check the production build:
-
-```bash
-npm run build
-```
-
-## Screens
-
-- Public homepage, activity browsing and filters
-- Deal details and group deal claim flow
-- Customer claim history with sample statuses
-- Login/registration form mock-up
-- Business demo dashboard, offers, customer claims and profile screens
-
-The business demo is available through **Business Demo** in the top navigation or **Preview the Business Dashboard** on the login screen.
-
-## Scope and limitations
-
-This milestone is a **coded front-end skeleton**, not the final system. All business-side data is sample data held in browser memory, and customer claims are simulated in browser local storage. Registration/authentication screens do **not** create real accounts; there is no Supabase integration, protected role access, payment processing, or deployed backend. Those are planned for the later implementation milestone.
-
-## Team workflow
-
-This code belongs in the team's shared GitHub repository. Both team members should review the screens, verify responsiveness, and document their contributions.
+## Notes
+- Demo login accepts a valid-looking email and a password of at least six characters; it is **not real authentication**.
+- Customer claims are stored in browser localStorage, not a database. The business claims are currently separate sample data.
+- No React Router added yet; navigation preserves the original in-memory page selection so existing behaviors remain stable.
+- Original colors and the earlier larger-text CSS are included; refine styling in `src/styles`.
+- No `node_modules` is bundled; install them locally with npm.

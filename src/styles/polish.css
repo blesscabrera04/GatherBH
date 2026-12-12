@@ -1,0 +1,127 @@
+:root {
+  --gh-ink: #24212d;
+  --gh-purple-deep: #39265b;
+  --gh-blue-on-dark: #aee8ff;
+  --gh-muted: #514b59;
+}
+
+.deals-section {
+  background: linear-gradient(145deg, #39265b 0%, #35234f 100%);
+  color: #ffffff;
+}
+.deals-section .deals-heading h2,
+.deals-section .section-heading h2 {
+  color: #ffffff;
+  font-size: clamp(34px, 4vw, 48px);
+  line-height: 1.14;
+}
+.deals-section .eyebrow.light,
+.deals-section .eyebrow.light span {
+  color: #aee8ff;
+}
+.deals-section .deals-heading > button,
+.deals-section .deals-heading > button:hover {
+  color: #ffffff;
+  border-color: rgba(255,255,255,.65);
+}
+.deals-section .deals-heading > button:focus-visible {
+  outline-color: #ffd76a;
+}
+.deals-section .deal-card {
+  background: #ffffff;
+  color: #24212d;
+  border: 1px solid #d5c9e8;
+  box-shadow: 0 14px 32px rgba(15, 8, 27, .18);
+}
+.deals-section .deal-body h3,
+.deals-section .deal-footer strong,
+.deals-section .deal-footer button {
+  color: #39265b;
+}
+.deals-section .deal-meta,
+.deals-section .deal-footer small {
+  color: #514b59;
+}
+.deals-section .empty-state {
+  background: #ffffff;
+  color: #24212d;
+}
+.deals-section .empty-state p { color: #514b59; }
+
+.footer-cta {
+  background: linear-gradient(115deg, #e2d2ff 0%, #efe2fb 52%, #fff0d6 100%);
+  border: 1px solid #d3bee8;
+}
+.footer-cta h2 { color: #292033; }
+.footer-cta span { color: #594080; }
+.footer-cta .footer-button {
+  background: #39265b;
+  color: #ffffff;
+  border: 2px solid #39265b;
+  box-shadow: 0 9px 22px rgba(57, 38, 91, .2);
+  font-size: 17px;
+  font-weight: 750;
+}
+.footer-cta .footer-button:hover {
+  background: #4d3475;
+  color: #ffffff;
+}
+.footer-main { background: #e9ddfa; color: #24212d; }
+.footer-main .footer-grid h4,
+.footer-main .footer-grid h3 { color: #39265b; font-size: 18px; }
+.footer-main .footer-grid button,
+.footer-main .footer-grid p,
+.footer-main .footer-brand > p,
+.footer-main .footer-bottom { color: #494051; font-size: 16px; }
+.footer-main .footer-grid button:hover { color: #39265b; text-decoration: underline; }
+.footer-main .newsletter input { color: #24212d; font-size: 16px; }
+.footer-main .newsletter input::placeholder { color: #514b59; opacity: 1; }
+.footer-main .newsletter button { color: #39265b; }
+.footer-main .footer-bottom { border-color: #b9a9cc; }
+
+.hero-copy > p,
+.section-heading > p,
+.how-intro > p,
+.step p { color: #514b59; font-size: 18px; line-height: 1.65; }
+.hero h1 { letter-spacing: -.055em; }
+.section-heading h2,
+.how-intro h2 { font-size: clamp(34px, 3.6vw, 46px); line-height: 1.17; }
+.search-bar input,
+.market-search input { font-size: 17px; }
+.search-bar input::placeholder,
+.market-search input::placeholder { color: #5a5362; opacity: 1; }
+.quick-search button { color: #39265b; font-size: 16px; font-weight: 650; }
+.category-content h3 { font-size: clamp(24px, 2vw, 30px); }
+.category-content p { font-size: 16px; }
+.market-card-body h3 { font-size: 22px; }
+.market-price strong { font-size: 20px; }
+.market-card-footer button { font-size: 17px; }
+.results-heading p { color: #514b59; }
+.browse-hero .browse-count,
+.browse-hero .browse-count span { color: #ffffff; }
+
+.surprise-panel .surprise-quick button:hover,
+.surprise-panel .surprise-quick button:focus-visible {
+  background: #39265b;
+  color: #ffffff;
+}
+.surprise-panel .surprise-shuffle:focus-visible { outline: 3px solid #24212d; outline-offset: 5px; }
+
+.business-app .business-muted,
+.business-app .business-disclaimer,
+.business-app th,
+.business-app td,
+.customer-profile-note { font-size: 16px; }
+.business-app .business-form label { font-size: 17px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .deal-card, .category-card, .market-card,
+  .deal-card *, .category-card *, .market-card * { transition: none !important; animation: none !important; }
+}
+@media (max-width: 700px) {
+  .footer-cta { padding: 32px 24px; }
+  .footer-cta .footer-button { font-size: 16px; }
+  .footer-main .footer-grid h4,
+  .footer-main .footer-grid h3 { font-size: 17px; }
+  .hero-copy > p, .section-heading > p, .step p { font-size: 16px; }
+}
