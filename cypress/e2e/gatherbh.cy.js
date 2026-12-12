@@ -85,7 +85,7 @@ describe('GatherBH - public customer workflows', () => {
     openOffer();
     cy.get('.details-metrics').should('contain.text', 'BHD 50')
       .and('contain.text', '6.25–12.50').and('contain.text', '4–8');
-    cy.contains('h3', 'Good to know').should('be.visible');
+    cy.contains('h3', 'A few things first').should('be.visible');
     cy.get('.claim-button').should('be.visible');
   });
 

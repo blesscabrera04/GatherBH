@@ -77,7 +77,6 @@ export function BrowsePage({
                   <br />
                   <em>next favourite plan.</em>
                 </h1>
-                <p>Explore original experiences and exclusive group prices across Bahrain.</p>
               </div>
               <div className="browse-count">
                 <strong>{marketplaceOffers.length}</strong>

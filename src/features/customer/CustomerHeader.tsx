@@ -14,7 +14,7 @@ export function CustomerHeader({ page, onNavigate }: { page: Page; onNavigate: (
       <div className="customer-nav section-shell">
         <Logo onClick={() => go("home")} />
         <nav className={open ? "open" : ""} aria-label="Customer navigation">
-          <button onClick={() => go("home")}>Home</button>
+          <button className={page === "home" ? "active" : ""} onClick={() => go("home")}>Home</button>
           <button
             className={["browse", "details", "claim"].includes(page) ? "active" : ""}
             onClick={() => go("browse")}
@@ -34,7 +34,7 @@ export function CustomerHeader({ page, onNavigate }: { page: Page; onNavigate: (
             </button>
             <button className="customer-logout" type="button" onClick={logout}>Log Out</button>
           </div>
-        ) : <button className="customer-logout" onClick={() => go("auth")}>Log In / Register</button>}
+        ) : <button className="customer-logout" onClick={() => go("auth")}>Login / Sign Up</button>}
         <button
           className={`menu-button ${open ? "open" : ""}`}
           onClick={() => setOpen(!open)}

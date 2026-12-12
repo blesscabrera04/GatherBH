@@ -1,0 +1,521 @@
+/*
+  Design fixes (visual only). Loaded after the other global stylesheets.
+*/
+
+/* 3a. Section labels ("eyebrows"): a matching dash after the text as well as before it.
+   Applies to every label that uses the dash, so they all stay consistent. */
+.eyebrow:has(> span)::after {
+  content: "";
+  flex: none;
+  width: 28px;
+  height: 2px;
+  border-radius: 2px;
+  background: #ff8a80; /* same coral as the left dash */
+}
+
+/* 3b. "How it works" step circles: dark purple with white numbers.
+   White on #39265b is about 12:1 contrast (WCAG AAA). */
+.steps .step-number {
+  background: #39265b;
+  color: #ffffff;
+  border-color: #39265b;
+  box-shadow: 0 8px 22px rgba(57, 38, 91, 0.28);
+}
+
+/* 4. "Something for every group": three equal, aligned cards.
+   The hover lift (translateY) from the existing styles is kept. */
+/* Phones: an older rule gave only the 2nd (Cinema) card a fixed 350px height,
+   which with its aspect ratio made it wider than the screen. Size it like the others. */
+@media (max-width: 760px) {
+  .category-card:nth-child(2) {
+    height: auto;
+  }
+}
+/* Small phones: the other cards are square here, so match the 2nd one too. */
+@media (max-width: 520px) {
+  .category-card:nth-child(2) {
+    aspect-ratio: 1;
+  }
+}
+
+/* Above 760px: three equal columns. Phones keep their single-column layout. */
+@media (min-width: 761px) {
+  .category-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+  }
+  .category-card,
+  .category-card:nth-child(2) {
+    margin-top: 0;
+  }
+}
+
+/* 5. "Make this week one to remember": a standalone box with space below
+   it and rounded corners all around, instead of being joined to the footer. */
+.footer-cta {
+  border-radius: 32px;
+  margin-bottom: clamp(48px, 6vw, 80px);
+}
+
+/* 7. One navigation bar style everywhere.
+   The public homepage bar (.site-header) is restyled to match the customer bar
+   (.customer-header): flat, full width, same height, same content width, same
+   tab spacing, same active underline and same button. Class names are unchanged. */
+
+/* Bar container: sticky like the customer bar. The negative margin keeps the
+   homepage hero in exactly the same place as before. */
+.site-header {
+  position: sticky;
+  top: 0;
+  inset: auto;
+  z-index: 30;
+  height: 72px;
+  margin-bottom: -72px;
+  padding-top: 0;
+  background: #f8f6f2;
+  border-bottom: 1px solid rgba(132, 80, 216, 0.09);
+  box-shadow: 0 4px 24px rgba(62, 40, 84, 0.04);
+}
+.site-header .nav-shell {
+  width: min(1240px, calc(100% - 64px)); /* same widths as .section-shell (customer bar) */
+  height: 100%;
+  margin: 0 auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+.site-header + main .hero::before,
+.customer-header + main .hero::before {
+  top: 72px; /* homepage hero background starts right under the bar (was 88px for the old floating bar) */
+}
+/* Logged-in customers see the customer bar on the homepage: same overlap so the hero sits identically. */
+.customer-header:has(+ main .hero) {
+  margin-bottom: -72px;
+}
+.customer-nav {
+  min-height: 0; /* was 90px, taller than the 72px bar, so items sat off-centre */
+}
+
+/* Tabs: same spacing, font and colours on both bars, a little more spread out. */
+.nav-links,
+.customer-nav nav {
+  gap: clamp(32px, 3.6vw, 52px);
+  margin-left: 0;
+}
+.nav-links button,
+.customer-nav nav button {
+  font-size: 16px;
+  font-weight: 700;
+  color: #39265b;
+}
+.nav-links button:hover,
+.nav-links button.active,
+.customer-nav nav button:hover,
+.customer-nav nav button.active {
+  color: #594080;
+}
+/* Active underline identical to the customer bar; no extra hover underline. */
+.nav-links button::after {
+  left: 25%;
+  right: 25%;
+  bottom: -13px;
+  border-radius: 2px;
+  background: #594080;
+  opacity: 0;
+  transition: none;
+}
+.nav-links button:hover::after {
+  right: 25%;
+}
+.nav-links button.active::after {
+  opacity: 1;
+}
+.customer-nav nav button.active::after {
+  background: #594080;
+}
+
+/* Login button: same as the customer bar's button. */
+.site-header .login-button {
+  min-height: 44px;
+  padding: 10px 20px;
+  gap: 0;
+  border: 1px solid #39265b;
+  border-radius: 999px;
+  background: #39265b;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  box-shadow: none;
+  transform: none;
+}
+.site-header .login-button:hover {
+  background: #4b3272;
+  transform: none;
+  box-shadow: none;
+}
+.customer-logout {
+  min-height: 44px;
+  padding: 10px 20px;
+}
+
+@media (max-width: 1100px) {
+  .site-header .nav-shell {
+    width: min(100% - 48px, 1240px);
+  }
+}
+@media (max-width: 760px) {
+  .site-header {
+    height: 68px;
+    margin-bottom: -68px;
+  }
+  .site-header + main .hero::before,
+  .customer-header + main .hero::before {
+    top: 68px;
+  }
+  .customer-header:has(+ main .hero) {
+    margin-bottom: -68px;
+  }
+  .site-header .nav-shell {
+    width: min(100% - 32px, 640px);
+  }
+  /* Phones: keep the login button visible next to the menu, like the customer bar. */
+  .site-header .login-button {
+    display: inline-flex;
+  }
+  /* Dropdown menu: same position and look as the customer bar's menu. */
+  .nav-links {
+    top: 66px;
+    padding: 9px;
+    border: 0;
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow: 0 15px 40px rgba(44, 35, 49, 0.15);
+  }
+  .nav-links button {
+    padding: 12px;
+  }
+  .site-header .mobile-login {
+    display: none;
+  }
+  .nav-links,
+  .customer-nav nav {
+    gap: 0;
+  }
+  .nav-links button.active::after {
+    display: none;
+  }
+}
+
+/* 8. Homepage hero background: gradient now runs from the top down
+   (deeper lavender at the top fading to the cream page colour), with a soft
+   yellow glow behind the photos. Replaces the left-to-right gradient. */
+.hero::before {
+  background:
+    radial-gradient(ellipse 42% 55% at 80% 30%, rgba(255, 215, 106, 0.30), transparent 70%),
+    radial-gradient(circle at 10% 78%, rgba(255, 138, 128, 0.12), transparent 26%),
+    linear-gradient(180deg, #e4d8fa 0%, #efe7fc 22%, #f7f2fd 48%, #faf7f9 75%, #f8f6f2 100%);
+}
+
+/* 9. "What would your group love to do?" search box: stands out more.
+   It now overlaps the bottom of the hero, has a visible purple border and a
+   deeper shadow, and its search button is visible again (yellow). */
+.search-wrap {
+  margin-top: -44px;
+  border: 1.5px solid #cdb8ea;
+  box-shadow:
+    0 22px 50px rgba(57, 38, 91, 0.16),
+    0 2px 0 rgba(57, 38, 91, 0.04);
+}
+.search-bar > svg {
+  color: #594080;
+}
+/* The button's background used a broken colour variable, so it was invisible
+   (white text on white). Yellow with dark text: about 12:1 contrast. */
+.search-bar button {
+  background: #ffd76a;
+  color: #24212d;
+  border: 2px solid #39265b;
+  border-radius: 999px;
+  font-weight: 700;
+  box-shadow: 3px 3px 0 #39265b;
+  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+.search-bar button:hover {
+  background: #ffcd45;
+  color: #24212d;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 #39265b;
+}
+/* Popular chips: a yellow hover state to match. */
+.quick-search button:hover,
+.quick-search button:focus-visible {
+  background: #ffe9a8;
+  color: #24212d;
+}
+
+@media (max-width: 760px) {
+  .search-wrap {
+    margin-top: 0; /* no overlap on phones: the floating photo card sits right above */
+  }
+  /* Phones previously showed the word "Search" via ::after; keep it readable. */
+  .search-bar button::after {
+    color: #24212d;
+  }
+}
+
+/* 10. More yellow: the homepage "Surprise Me" button now matches the yellow
+   "Surprise Me" button on the Explore Deals page. Dark text on yellow ≈ 12:1. */
+.hero-actions .secondary-button {
+  background: #ffd76a;
+  color: #24212d;
+  border: 2px solid #39265b;
+  box-shadow: 4px 5px 0 #39265b;
+}
+.hero-actions .secondary-button:hover {
+  background: #ffcd45;
+  color: #24212d;
+}
+
+/* Small phones: long section labels wrap onto two lines, which would leave the
+   right-hand dash floating at the edge, so only the left dash is shown there. */
+@media (max-width: 520px) {
+  .eyebrow:has(> span)::after {
+    display: none;
+  }
+}
+
+/* 11. Explore Deals banner: the offer count ("11") was dark purple on the dark
+   purple banner and could not be seen. Now the same light blue as
+   "next favourite plan." in the heading (about 9:1 contrast on the banner). */
+.browse-hero .browse-count strong {
+  color: #aee8ff;
+  -webkit-text-fill-color: #aee8ff;
+}
+
+/* 12. Homepage hero: the main heading is the focus.
+   Contrast on the hero background (WCAG AA needs 4.5:1, AAA 7:1):
+     heading            #241536  ≈ 14.7:1  (was 11.6:1)
+     "Better together." #4e2c8c  ≈  8.8:1  (was  6.9:1)
+     paragraph, label   unchanged, ≈ 7.3–7.5:1 on the lighter background
+   Yellow stays #ffd76a (dark text ≈ 11.4:1). */
+.hero h1 {
+  color: #241536;
+}
+.hero h1 em {
+  color: #4e2c8c;
+  -webkit-text-fill-color: #4e2c8c;
+}
+
+/* "Made for the crew" sticker: moved left so it sits
+   diagonally across the main photo's top-left corner. */
+.hero-sticker {
+  left: -4%;
+  top: 2px;
+}
+@media (max-width: 900px) {
+  .hero-sticker {
+    left: -2%;
+    top: 4px;
+  }
+}
+@media (max-width: 650px) {
+  .hero-sticker {
+    left: -1%;
+    top: 0;
+  }
+}
+
+/* 13. Fonts: Bricolage Grotesque (titles) + Outfit (body), free Google Fonts used
+   as look-alikes for Snaga Uni Display + Neulis Sans. The old heading letter-spacing
+   (down to -0.055em) was tuned for Plus Jakarta Sans and makes Bricolage's letters
+   touch, so headings get a lighter negative tracking that suits the new font. */
+h1, h2, h3, h4, h5, h6 {
+  letter-spacing: -0.015em !important;
+}
+.hero h1,
+.browse-title-row h1 {
+  letter-spacing: -0.025em !important;
+}
+.logo {
+  letter-spacing: -0.3px;
+}
+
+/* 14. Login / Sign Up page logo: "BH" was light blue on the light lavender panel
+   (hard to read). It now matches the main navigation logo: dark plum "Gather"
+   and purple "BH". */
+.auth-visual .logo-light {
+  color: #34204f;
+}
+.auth-visual .logo-light b {
+  color: #4e2c8c;
+}
+.auth-visual .logo-light .logo-mark span {
+  border-color: #6b35be;
+}
+
+/* 15. Offer details page (after "View Details"): matches the homepage look.
+   Same lavender-to-cream gradient as the hero, dark plum headings, white
+   cards, and the yellow + plum-outline buttons/stickers used on the homepage. */
+main.details-page {
+  position: relative;
+  isolation: isolate;
+}
+main.details-page::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  background:
+    radial-gradient(ellipse 42% 55% at 80% 20%, rgba(255, 215, 106, 0.30), transparent 70%),
+    radial-gradient(circle at 10% 78%, rgba(255, 138, 128, 0.12), transparent 26%),
+    linear-gradient(180deg, #e4d8fa 0%, #efe7fc 22%, #f7f2fd 48%, #faf7f9 75%, #f8f6f2 100%);
+}
+body:has(main.details-page) { overflow-x: hidden; }
+.details-page .back-link { color: #594080; }
+.details-page .back-link:hover { color: #241536; }
+.details-page .details-image {
+  border: 6px solid #ffffff;
+  box-shadow: 0 30px 60px rgba(57, 38, 91, 0.20);
+}
+.details-page .details-image-label span {
+  background: #ffd76a;
+  color: #24212d;
+  border: 2px solid #39265b;
+  box-shadow: 3px 4px 0 #39265b;
+  transform: rotate(-4deg);
+}
+.details-page .details-business { color: #594080; }
+.details-page .details-content h1 { color: #241536; }
+.details-page .details-location { color: #4b4357; }
+.details-page .details-location svg { color: #6b35be; }
+.details-page .details-description { color: #4b4357; }
+.details-page .details-metrics {
+  padding: 22px 24px;
+  border: 1.5px solid #e3d7f5;
+  border-radius: 22px;
+  background: #ffffff;
+  box-shadow: 0 18px 40px rgba(57, 38, 91, 0.10);
+}
+.details-page .details-metrics > div { border-color: rgba(57, 38, 91, 0.12); }
+.details-page .details-metrics small { color: #625a70; }
+.details-page .details-metrics strong { color: #39265b; }
+.details-page .details-metrics span { color: #625a70; }
+.details-page .terms-box {
+  background: #ffffff;
+  border: 1.5px solid #e3d7f5;
+  box-shadow: 0 18px 40px rgba(57, 38, 91, 0.08);
+}
+.details-page .terms-box h3 { color: #241536; }
+.details-page .terms-box li { color: #4b4357; }
+.details-page .terms-box li span { color: #6b35be; }
+.details-page .claim-button {
+  background: #ffd76a;
+  color: #24212d;
+  border: 2px solid #39265b;
+  border-radius: 999px;
+  box-shadow: 4px 5px 0 #39265b;
+}
+.details-page .claim-button:hover {
+  background: #ffcd45;
+  color: #24212d;
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 6px 0 #39265b;
+}
+.details-page .claim-note { color: #625a70; }
+
+/* 16. Location shown once. The location pill on the image (cards) and the
+   location text on the details image were repeats of the "📍 Area, Bahrain"
+   line in the text below, so they are hidden visually. They stay in the page
+   (the automated tests read the card pill). */
+.market-card-image > small,
+.details-page .details-image-label strong {
+  display: none;
+}
+
+/* 17. Login / Create Account contrast (subtle). Only grey text that was too
+   faint and barely-visible input outlines are darkened; layout and colours of
+   the main elements are unchanged. */
+.auth-page .auth-visual-content p { color: #4b4357; }
+.auth-page .auth-heading p { color: #554d63; }
+.auth-page .auth-tabs button:not(.active) { color: #594080; }
+.auth-page .auth-tabs button:not(.active):hover { color: #241536; }
+.auth-page .account-picker button:not(.active) {
+  background: #ffffff;
+  border-color: rgba(57, 38, 91, 0.2);
+}
+.auth-page .account-picker button:not(.active) small { color: #625a70; }
+.auth-page .account-picker button.active small { color: #ddd2f0; }
+.auth-page .input-wrap { background: #ffffff; }
+.auth-page .input-wrap:not(.error):not(:focus-within) { border-color: rgba(57, 38, 91, 0.24); }
+.auth-page .input-wrap svg { color: #7a6e8c; }
+.auth-page .input-wrap input::placeholder { color: #786e85; opacity: 1; }
+.auth-page .auth-switch { color: #625a70; }
+
+/* 18. Claim page summary card (right side): the light blue category/business
+   text sat on a pale lavender card. Keep the blue feel but in a deeper shade
+   that reads clearly, and darken the faint grey labels. */
+.claim-summary > div > span {
+  color: #1d5f80;
+}
+.claim-summary > div > p {
+  color: #1d5f80;
+}
+.claim-summary li small {
+  color: #625a70;
+}
+.claim-summary li,
+.claim-summary li svg {
+  color: #39265b;
+}
+.claim-form-card .claim-note,
+.claim-form-card > p,
+.claim-form-card form p {
+  color: #625a70;
+}
+
+/* 19. My Claims header: white/light-blue text sat on the light lavender banner.
+   Now dark plum heading, purple label and dark grey subtitle (same as the
+   homepage hero). Faint grey labels in the claims list are darkened too. */
+.claims-hero h1 {
+  color: #241536;
+  -webkit-text-fill-color: #241536;
+}
+.claims-hero .eyebrow.light {
+  color: #594080;
+}
+.claims-hero p {
+  color: #4b4357;
+}
+.claims-page .claim-row small {
+  color: #625a70;
+}
+.claims-page .claims-toolbar button:not(.active) {
+  color: #4b4357;
+}
+
+/* 20. Submit Claim button matches "Claim This Deal" / "Surprise Me":
+   yellow with a plum outline and offset shadow. */
+.claim-form-card .claim-button {
+  background: #ffd76a;
+  color: #24212d;
+  border: 2px solid #39265b;
+  border-radius: 999px;
+  box-shadow: 4px 5px 0 #39265b;
+}
+.claim-form-card .claim-button:hover:not(:disabled) {
+  background: #ffcd45;
+  color: #24212d;
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 6px 0 #39265b;
+}
+.claim-form-card .claim-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

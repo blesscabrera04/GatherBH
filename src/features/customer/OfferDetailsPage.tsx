@@ -78,7 +78,7 @@ export function OfferDetailsPage({
               </div>
             </div>
             <div className="terms-box">
-              <h3>Good to know</h3>
+              <h3>A few things first</h3>
               <ul>
                 {offer.terms.map((term) => (
                   <li key={term}>

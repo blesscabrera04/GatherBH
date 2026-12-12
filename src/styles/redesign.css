@@ -1,5 +1,5 @@
 /* GatherBH final interface: shared typography, consistent media and accessible layouts. */
-:root { --font-heading: "Plus Jakarta Sans", system-ui, sans-serif; --font-body: "DM Sans", system-ui, sans-serif; }
+:root { --font-heading: "Bricolage Grotesque", system-ui, sans-serif; --font-body: "Outfit", system-ui, sans-serif; }
 body, .business-app { font-family: var(--font-body); font-weight: 400; }
 h1,h2,h3,h4,h5,h6,.business-app h1,.business-app h2 { font-family: var(--font-heading); font-weight: 700; letter-spacing: -.035em; }
 button, input, select, textarea { font-family: var(--font-body); }

@@ -4,27 +4,24 @@ import { useOffers } from "../../lib/useOffers";
 import { SurprisePicker } from "./SurprisePicker";
 import { photos, categories } from "../../data/marketplace";
 import { Icon, Arrow, SearchIcon, UsersIcon, Logo } from "../../components/Icons";
+import { useDemoSession } from "../auth/SessionContext";
+import { CustomerHeader } from "../customer/CustomerHeader";
 function Header({ onNavigate }: { onNavigate: (page: Page) => void }) {
   const [menuOpen, setMenuOpen] = useState(false);
-  const goTo = (id: string) => {
-    setMenuOpen(false);
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
-  };
 
   return (
     <header className="site-header">
       <div className="nav-shell">
         <Logo />
         <nav className={`nav-links ${menuOpen ? "open" : ""}`} aria-label="Main navigation">
-          <button onClick={() => onNavigate("home")}>Home</button>
+          <button className="active" onClick={() => onNavigate("home")}>Home</button>
           <button onClick={() => onNavigate("browse")}>Explore Deals</button>
-          <button onClick={() => goTo("how-it-works")}>How It Works</button>
           <button className="mobile-login" onClick={() => onNavigate("auth")}>
             Login / Sign Up
           </button>
         </nav>
         <button className="login-button" onClick={() => onNavigate("auth")}>
-          Login / Sign Up <Arrow />
+          Login / Sign Up
         </button>
         <button
           aria-label="Toggle navigation"
@@ -146,9 +143,6 @@ function Categories({ setQuery, offers }: { setQuery: (value: string) => void; o
           </div>
           <h2>Something for every group</h2>
         </div>
-        <p>
-          From laid-back dinners to competitive nights out, find a plan everyone will say yes to.
-        </p>
       </div>
       <div className="category-grid">
         {categories.map((category, index) => (
@@ -184,7 +178,7 @@ function Deals({ query, setQuery, offers, onChoose }: { query: string; setQuery:
   const visibleDeals = useMemo(() => {
     const normalized = query.toLowerCase().trim();
     const searchTerm = normalized === "movie night" ? "cinema" : normalized;
-    return offers.filter(offer => !normalized || `${offer.title} ${offer.business} ${offer.category} ${offer.location} ${offer.description}`.toLowerCase().includes(searchTerm)).map(offer => ({ ...offer, venue: offer.business, group: `${offer.minGroup}–${offer.maxGroup} people`, badge: "Group offer" }));
+    return offers.filter(offer => !normalized || `${offer.title} ${offer.business} ${offer.category} ${offer.location} ${offer.description}`.toLowerCase().includes(searchTerm)).map(offer => ({ ...offer, venue: offer.business, group: `${offer.minGroup}–${offer.maxGroup} people` }));
   }, [query, offers]);
 
   return (
@@ -216,7 +210,6 @@ function Deals({ query, setQuery, offers, onChoose }: { query: string; setQuery:
               <article className="deal-card" key={deal.id}>
                 <div className="deal-image">
                   <img alt={deal.title} src={deal.image} loading="lazy" decoding="async" />
-                  <span className="deal-badge">{deal.badge}</span>
                   <button
                     aria-label={`${saved.includes(deal.title) ? "Remove" : "Save"} ${deal.title}`}
                     className={`heart ${saved.includes(deal.title) ? "saved" : ""}`}
@@ -397,9 +390,14 @@ export function HomePage({ onNavigate, onChoose }: { onNavigate: (page: Page) =>
   const { offers, loading, error } = useOffers();
   const [query, setQuery] = useState("");
   const explore = () => onNavigate("browse");
+  const { session } = useDemoSession();
   return (
     <>
-      <Header onNavigate={onNavigate} />
+      {session?.role === "customer" ? (
+        <CustomerHeader page="home" onNavigate={onNavigate} />
+      ) : (
+        <Header onNavigate={onNavigate} />
+      )}
       <main>
         <Hero onExplore={explore} />
         <div className="section-shell">
